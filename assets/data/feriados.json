@@ -1,0 +1,110 @@
+{
+  "status": "success",
+  "data": [
+    {
+      "date": "2025-01-01",
+      "title": "Año Nuevo",
+      "type": "Civil",
+      "irrenunciable": "1",
+      "comments": ""
+    },
+    {
+      "date": "2025-04-18",
+      "title": "Viernes Santo",
+      "type": "Religioso",
+      "irrenunciable": "1",
+      "comments": ""
+    },
+    {
+      "date": "2025-04-19",
+      "title": "Sábado Santo",
+      "type": "Religioso",
+      "irrenunciable": "1",
+      "comments": ""
+    },
+    {
+      "date": "2025-05-01",
+      "title": "Día del Trabajo",
+      "type": "Civil",
+      "irrenunciable": "1",
+      "comments": ""
+    },
+    {
+      "date": "2025-05-21",
+      "title": "Día de las Glorias Navales",
+      "type": "Civil",
+      "irrenunciable": "0",
+      "comments": ""
+    },
+    {
+      "date": "2025-06-29",
+      "title": "San Pedro y San Pablo",
+      "type": "Religioso",
+      "irrenunciable": "0",
+      "comments": "Se traslada al lunes 30 de junio"
+    },
+    {
+      "date": "2025-07-16",
+      "title": "Día de la Virgen del Carmen",
+      "type": "Religioso",
+      "irrenunciable": "0",
+      "comments": ""
+    },
+    {
+      "date": "2025-08-15",
+      "title": "Asunción de la Virgen",
+      "type": "Religioso",
+      "irrenunciable": "0",
+      "comments": ""
+    },
+    {
+      "date": "2025-09-18",
+      "title": "Día de la Independencia Nacional",
+      "type": "Civil",
+      "irrenunciable": "1",
+      "comments": ""
+    },
+    {
+      "date": "2025-09-19",
+      "title": "Día de las Glorias del Ejército",
+      "type": "Civil",
+      "irrenunciable": "1",
+      "comments": ""
+    },
+    {
+      "date": "2025-10-12",
+      "title": "Encuentro de Dos Mundos",
+      "type": "Civil",
+      "irrenunciable": "0",
+      "comments": "Se traslada al lunes 13 de octubre"
+    },
+    {
+      "date": "2025-10-31",
+      "title": "Día Nacional de las Iglesias Evangélicas y Protestantes",
+      "type": "Religioso",
+      "irrenunciable": "0",
+      "comments": ""
+    },
+    {
+      "date": "2025-11-01",
+      "title": "Día de Todos los Santos",
+      "type": "Religioso",
+      "irrenunciable": "0",
+      "comments": ""
+    },
+    {
+      "date": "2025-12-08",
+      "title": "Inmaculada Concepción",
+      "type": "Religioso",
+      "irrenunciable": "0",
+      "comments": ""
+    },
+    {
+      "date": "2025-12-25",
+      "title": "Navidad",
+      "type": "Religioso",
+      "irrenunciable": "1",
+      "comments": ""
+    }
+  ]
+}
